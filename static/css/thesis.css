@@ -238,7 +238,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 .robot-tabs.tabs-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .robot-tabs.tabs-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .robot-tabs.tabs-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-.robot-tabs.tabs-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+.robot-tabs.tabs-9 { grid-template-columns: repeat(9, minmax(0, 1fr)); }
 .robot-tabs.tabs-under { margin: -.5rem auto 1.5rem; }
 .robot-tabs button small { display: block; font-size: .7rem; color: #9097a1; }
 
@@ -307,7 +307,8 @@ pre.bibtex {
 @media screen and (max-width: 768px) {
   .publication-title.title.is-1 { font-size: 2rem; }
   .content.has-text-justified { text-align: left !important; }
-  .robot-tabs, .robot-tabs.tabs-6, .robot-tabs.tabs-8 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .robot-tabs, .robot-tabs.tabs-6 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .robot-tabs.tabs-9 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .robot-tabs.tabs-5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .video-grid > div { flex-basis: calc((100% - 8px) / 2); }
   .robot-tabs.tabs-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
