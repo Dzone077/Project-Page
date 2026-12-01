@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="description"
-        content="Natural and Robust Humanoid Locomotion using Reinforcement Learning: M.Sc. thesis on legged, whole-body, reference-motion and stair locomotion for the Booster T1 and six other humanoids.">
+        content="Natural and Robust Humanoid Locomotion using Reinforcement Learning: M.Sc. thesis on legged, whole-body, reference-motion and stair locomotion for the Booster T1 and seven other humanoids.">
   <meta name="keywords" content="humanoid locomotion, reinforcement learning, Booster T1, motion retargeting, stair climbing, sim-to-real">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Natural and Robust Humanoid Locomotion using Reinforcement Learning</title>
@@ -30,7 +30,7 @@
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
-  <link rel="stylesheet" href="./static/css/thesis.css?v=25">
+  <link rel="stylesheet" href="./static/css/thesis.css?v=26">
   <link rel="icon" href="./static/images/IST_Logo_cropped.png">
 
   <!-- KaTeX: the equations are written in LaTeX, as in the thesis -->
@@ -127,7 +127,7 @@
       <h2 class="subtitle has-text-centered" style="margin-top:1rem">
         Reinforcement learning locomotion for the <b>Booster T1</b>: legged and <b>whole-body</b> walking deployed on
         the real robot, a natural gait learned from <b>human motion capture</b>, and <b>perceptive height
-        traversal</b>, all replicated on six further humanoids.
+        traversal</b>, all replicated on seven further humanoids.
       </h2>
     </div>
   </div>
@@ -158,7 +158,7 @@
             a policy that observes a heightmap of the terrain ahead learns ascent and descent as structured
             sub-movements and, in simulation, climbs steps of up to 25&nbsp;cm. It is blended with the walking policy so
             that neither behavior degrades and transitions remain smooth. Every stage follows the same training and
-            validation pipeline, and is replicated on <b>six further state-of-the-art humanoid robots</b>.
+            validation pipeline, and is replicated on <b>seven further state-of-the-art humanoid robots</b>.
           </p>
         </div>
       </div>
@@ -170,16 +170,16 @@
       <div class="stat"><span class="value">0.95&ndash;0.99</span><span class="label">Sim-to-real correlation of the arm trajectories</span></div>
       <div class="stat"><span class="value">~65%</span><span class="label">Fewer training steps with reference motion</span></div>
       <div class="stat"><span class="value">25&nbsp;cm</span><span class="label">Step height climbed in validation (18&nbsp;cm regulated maximum)</span></div>
-      <div class="stat"><span class="value">7</span><span class="label">Humanoid robots, one shared pipeline</span></div>
+      <div class="stat"><span class="value">8</span><span class="label">Humanoid robots, one shared pipeline</span></div>
     </div>
 
     <h3 class="subhead has-text-centered">Structure of the Work</h3>
     <figure class="media-figure">
-      <img src="./static/images/thesis/structure.png?v=2" alt="Diagram of the four objectives, the per-objective loop and the cross-robot study" loading="lazy">
+      <img src="./static/images/thesis/structure2.png?v=2" alt="Diagram of the four objectives, the per-objective loop and the cross-robot study" loading="lazy">
       <figcaption>Four objectives build on each other: Legged Locomotion, Whole-Body Locomotion (with an
         Energy Efficiency formulation), Reference Motion Fine-Tuning and Perceptive Height Traversal. Each one goes
         through the same loop: train, validate sim-to-sim, deploy, and compare against the previous behaviour, and
-        each is replicated on six further humanoids.</figcaption>
+        each is replicated on seven further humanoids.</figcaption>
     </figure>
 
     <h3 class="subhead has-text-centered">Simulator Pipeline</h3>
@@ -209,6 +209,7 @@
     <div class="robot-grid">
       <figure><img class="framed-image" src="./static/images/thesis/model_t1.jpg?v=2" alt="Booster T1" loading="lazy"><figcaption class="rname"><img class="rlogo" src="./static/images/logos/booster.png" alt="Booster logo">Booster T1</figcaption></figure>
       <figure><img class="framed-image" src="./static/images/thesis/model_k1.jpg?v=2" alt="Booster K1" loading="lazy"><figcaption class="rname"><img class="rlogo" src="./static/images/logos/booster.png" alt="Booster logo">Booster K1</figcaption></figure>
+      <figure><img class="framed-image" src="./static/images/thesis/model_t2.jpg?v=2" alt="Booster T2" loading="lazy"><figcaption class="rname"><img class="rlogo" src="./static/images/logos/booster.png" alt="Booster logo">Booster T2</figcaption></figure>
       <figure><img class="framed-image" src="./static/images/thesis/model_g1.jpg?v=2" alt="Unitree G1" loading="lazy"><figcaption class="rname"><img class="rlogo" src="./static/images/logos/unitree.png" alt="Unitree logo">Unitree G1</figcaption></figure>
       <figure><img class="framed-image" src="./static/images/thesis/model_gr3.jpg?v=2" alt="Fourier GR3" loading="lazy"><figcaption class="rname"><img class="rlogo" src="./static/images/logos/fourier.png" alt="Fourier logo">Fourier GR3</figcaption></figure>
       <figure><img class="framed-image" src="./static/images/thesis/model_a3.jpg?v=2" alt="AgiBot A3" loading="lazy"><figcaption class="rname"><img class="rlogo" src="./static/images/logos/agibot.png" alt="AgiBot logo">AgiBot A3</figcaption></figure>
@@ -216,8 +217,8 @@
       <figure><img class="framed-image" src="./static/images/thesis/model_kangaroo.jpg?v=2" alt="PAL Kangaroo" loading="lazy"><figcaption class="rname"><img class="rlogo word" src="./static/images/logos/pal.png" alt="PAL Robotics">Kangaroo</figcaption></figure>
     </div>
     <figure class="media-figure" style="margin-top:1.25rem">
-      <img class="framed-image" src="./static/images/thesis/robots_lineup_rest.jpg?v=2" alt="The seven robots side by side at rest" loading="lazy">
-      <img class="framed-image" src="./static/images/thesis/robots_lineup_wingspan.jpg?v=2" alt="The seven robots side by side with arms extended" loading="lazy" style="margin-top:8px">
+      <img class="framed-image" src="./static/images/thesis/robots_lineup_rest.jpg?v=3" alt="The eight robots side by side at rest" loading="lazy">
+      <img class="framed-image" src="./static/images/thesis/robots_lineup_wingspan.jpg?v=3" alt="The eight robots side by side with arms extended" loading="lazy" style="margin-top:8px">
       <figcaption>The studied robots side by side, standing at rest and showing their total wingspan.</figcaption>
     </figure>
 
@@ -629,7 +630,7 @@
 
     <figure class="media-figure">
       <video controls muted loop playsinline preload="none" data-lazy poster="./static/media/posters/ref_library.jpg"><source src="./static/media/ref_library.mp4" type="video/mp4"></video>
-      <figcaption>Motion-capture recording, retargeting onto the T1, morphology-optimised retargeting onto the six other
+      <figcaption>Motion-capture recording, retargeting onto the T1, morphology-optimised retargeting onto the other
         robots, and the processed motion library.</figcaption>
     </figure>
 
@@ -719,10 +720,11 @@
       </div>
     </div>
 
-    <h3 class="subhead">On the Six Other Robots</h3>
+    <h3 class="subhead">On the Other Robots</h3>
     <figure class="media-figure">
       <div class="video-grid">
         <div><span class="rname"><img class="rlogo" src="./static/images/logos/booster.png" alt="Booster logo">Booster K1</span><video muted loop playsinline preload="none" data-lazy poster="./static/media/posters/robots_ref_k1.jpg"><source src="./static/media/robots_ref/k1.mp4" type="video/mp4"></video></div>
+        <div><span class="rname"><img class="rlogo" src="./static/images/logos/booster.png" alt="Booster logo">Booster T2</span><video muted loop playsinline preload="none" data-lazy poster="./static/media/posters/robots_ref_t2.jpg"><source src="./static/media/robots_ref/t2.mp4" type="video/mp4"></video></div>
         <div><span class="rname"><img class="rlogo" src="./static/images/logos/fourier.png" alt="Fourier logo">Fourier GR3</span><video muted loop playsinline preload="none" data-lazy poster="./static/media/posters/robots_ref_gr3.jpg"><source src="./static/media/robots_ref/gr3.mp4" type="video/mp4"></video></div>
         <div><span class="rname"><img class="rlogo" src="./static/images/logos/unitree.png" alt="Unitree logo">Unitree G1</span><video muted loop playsinline preload="none" data-lazy poster="./static/media/posters/robots_ref_g1.jpg"><source src="./static/media/robots_ref/g1.mp4" type="video/mp4"></video></div>
         <div><span class="rname"><img class="rlogo" src="./static/images/logos/agibot.png" alt="AgiBot logo">AgiBot A3</span><video muted loop playsinline preload="none" data-lazy poster="./static/media/posters/robots_ref_a3.jpg"><source src="./static/media/robots_ref/a3.mp4" type="video/mp4"></video></div>
@@ -916,8 +918,8 @@
     <h2 class="title is-3">Cross-Embodiment</h2>
     <div class="content has-text-justified">
       <p>
-        Every training and validation environment has a counterpart for six additional robots: the Unitree G1, Booster
-        K1, Fourier GR3, AgiBot A3, PAL Robotics Kangaroo and Deep Robotics DR02. They test whether the methods
+        Every training and validation environment has a counterpart for seven additional robots: the Unitree G1, Booster
+        K1, Booster T2, Fourier GR3, AgiBot A3, PAL Robotics Kangaroo and Deep Robotics DR02. They test whether the methods
         generalise across stature and morphology: the shorter K1, the human-like proportions of the G1, the greater
         height and weight of the GR3, A3 and DR02, and the Kangaroo's parallel leg linkage. On stairs, the reachable
         heights follow leg length.
@@ -925,11 +927,12 @@
     </div>
 
     <figure class="media-figure">
-      <video id="robot-video" muted loop playsinline preload="none" data-lazy poster="./static/media/posters/robots_all.jpg"><source src="./static/media/robots/all.mp4" type="video/mp4"></video>
-      <div class="robot-tabs" role="group" aria-label="Robot videos">
-        <button type="button" aria-pressed="true" data-video="./static/media/robots/all.mp4"><small>Height Traversal</small>All Six</button>
+      <video id="robot-video" muted loop playsinline preload="none" data-lazy poster="./static/media/posters/robots_all.jpg?v=3"><source src="./static/media/robots/all.mp4?v=3" type="video/mp4"></video>
+      <div class="robot-tabs tabs-8" role="group" aria-label="Robot videos">
+        <button type="button" aria-pressed="true" data-video="./static/media/robots/all.mp4?v=3"><small>Height Traversal</small>All Eight</button>
         <button type="button" aria-pressed="false" data-video="./static/media/robots/g1.mp4"><small><img class="tab-logo" src="./static/images/logos/unitree.png" alt="unitree"></small>G1</button>
         <button type="button" aria-pressed="false" data-video="./static/media/robots/k1.mp4"><small><img class="tab-logo" src="./static/images/logos/booster.png" alt="booster"></small>K1</button>
+        <button type="button" aria-pressed="false" data-video="./static/media/robots/t2.mp4"><small><img class="tab-logo" src="./static/images/logos/booster.png" alt="booster"></small>T2</button>
         <button type="button" aria-pressed="false" data-video="./static/media/robots/gr3.mp4"><small><img class="tab-logo" src="./static/images/logos/fourier.png" alt="fourier"></small>GR3</button>
         <button type="button" aria-pressed="false" data-video="./static/media/robots/a3.mp4"><small><img class="tab-logo" src="./static/images/logos/agibot.png" alt="agibot"></small>A3</button>
         <button type="button" aria-pressed="false" data-video="./static/media/robots/dr02.mp4"><small><img class="tab-logo word" src="./static/images/logos/deeprobotics.png" alt="deeprobotics"></small>DR02</button>
@@ -942,7 +945,7 @@
     <h3 class="subhead">Height Traversal Across Robots</h3>
     <div class="content has-text-justified">
       <p>
-        Climbing the same flight, all six robots converge to the same basic strategy: the lead leg flexes strongly at
+        Climbing the same flight, the robots converge to the same basic strategy: the lead leg flexes strongly at
         the hip and knee at the start of each step, while the trailing leg follows later in the cycle with a smaller
         excursion. What differs is the effort. For the smaller T1 and K1 a 15&nbsp;cm step is large in proportion to
         their legs, and their lead hip reaches the highest flexion of the group, whereas the taller A3 and GR3 clear
@@ -950,13 +953,13 @@
         than twice as long, taking extra footsteps on each tread to reposition before the next step.
       </p>
     </div>
-    <figure class="media-figure plot" style="max-width:none"><img src="./static/images/thesis/stairs_robots_joints.png?v=3" alt="Leg pitch joints of six robots climbing the same flight" loading="lazy">
-      <figcaption>Leg pitch joints of six robots climbing the same flight of twelve 15&nbsp;cm steps with 0.4&nbsp;m
+    <figure class="media-figure plot" style="max-width:none"><img src="./static/images/thesis/stairs_robots_joints.png?v=3" alt="Leg pitch joints of the T1, K1, G1, GR3, A3 and DR02 climbing the same flight" loading="lazy">
+      <figcaption>Leg pitch joints of the T1, K1, G1, GR3, A3 and DR02 climbing the same flight of twelve 15&nbsp;cm steps with 0.4&nbsp;m
         treads at 0.5&nbsp;m/s; each step cycle climbs exactly one step. Lines show the mean and bands
         &plusmn;1 standard deviation across step cycles.</figcaption></figure>
 
-    <figure class="media-figure plot" style="max-width:none"><img src="./static/images/thesis/stairs_success_robots.png?v=2" alt="Full-flight ascent success of the additional robots" loading="lazy">
-      <figcaption>Full-flight ascent success of every additional robot by step height, for 0.4, 0.6 and
+    <figure class="media-figure plot" style="max-width:none"><img src="./static/images/thesis/stairs_success_robots.png?v=2" alt="Full-flight ascent success of the K1, G1, GR3, A3, DR02 and Kangaroo" loading="lazy">
+      <figcaption>Full-flight ascent success of the K1, G1, GR3, A3, DR02 and Kangaroo by step height, for 0.4, 0.6 and
         0.8&nbsp;m treads, in MuJoCo and Isaac Sim (400 randomized-start episodes per condition, 95% Wilson
         intervals).</figcaption></figure>
     <div class="split media-wide">
@@ -1001,7 +1004,7 @@
         <source src="./static/media/full_film_plots.mp4" type="video/mp4">
       </video>
       <figcaption>Motion capture, retargeting, motion library, Isaac Sim, real-robot deployment with its joint angles
-        drawn live, the T1 on stairs, and the six other robots.</figcaption>
+        drawn live, the T1 on stairs, and the other robots.</figcaption>
     </figure>
   </div>
 </section>
