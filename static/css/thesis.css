@@ -303,6 +303,14 @@ pre.bibtex {
   font-size: .82rem;
   white-space: pre-wrap;
 }
+.bibtex-block { position: relative; }
+.bibtex-block .copy-bibtex {
+  position: absolute;
+  top: .6rem;
+  right: .6rem;
+  z-index: 1;
+}
+.bibtex-block pre.bibtex { padding-right: 5.5rem; }
 
 @media screen and (max-width: 768px) {
   .publication-title.title.is-1 { font-size: 2rem; }
